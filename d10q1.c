@@ -11,9 +11,7 @@ Input:
 level
 
 Output:
-YES
-
-Explanation: String reads same forwards and backwards*/
+YES*/
 #include <stdio.h>
 #include <string.h>
 
